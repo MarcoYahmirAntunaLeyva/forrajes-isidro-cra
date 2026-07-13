@@ -5,9 +5,10 @@ export default function Sobre() {
     <section id="nosotros" className="sobre">
       <div className="container sobre-grid">
         <div className="sobre-heading">
-          <p className="eyebrow">Nuestra historia</p>
-          <h2>Un negocio familiar, de rancho a rancho</h2>
-        </div>
+  <p className="eyebrow">Nuestra historia</p>
+  <h2>Un negocio familiar, de rancho a rancho</h2>
+  <img src="/forraje.jpeg" alt="Foto del local" style={{borderRadius: '12px', marginTop: '1rem', maxWidth: '320px',width: '100%', objectFit: 'cover', boxShadow: '0 2px 12px rgba(0,0,0,0.08)'}} />
+</div>
 
         <div className="sobre-body">
           <p>

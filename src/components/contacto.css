@@ -64,7 +64,7 @@
   padding: 12px 14px;
   border: 1px solid rgba(239,232,216,0.28);
   background: rgba(239,232,216,0.07);
-  color: var(--paper);
+  color: var(--wheat-light);
   border-radius: 4px;
 }
 .contacto-form input::placeholder { color: rgba(239,232,216,0.45); }

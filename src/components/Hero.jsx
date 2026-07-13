@@ -15,38 +15,32 @@ export default function Hero() {
             con servicio por costal, por volumen y a domicilio cuando lo necesitas.
           </p>
           <div className="hero-actions">
-            {/* <a
-              href="https://wa.me/5216183206091?text=Hola%2C+quiero+hacer+un+pedido+de+forrajes.+Por+favor+me+pueden+atender."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              Pedir por WhatsApp
-            </a> */}
+    
             <a href="#productos" className="btn btn-ghost">Ver productos</a>
           </div>
         </div>
 
         <div className="hero-media">
-          <div className="silo-card">
-            <span className="silo-label">Surtido diario</span>
-            <div className="silo-stack">
-              <div className="silo-item">
-                <strong>24 h</strong>
-                <span>Respuesta por pedido</span>
-              </div>
-              <div className="silo-item">
-                <strong>+20</strong>
-                <span>Productos en stock</span>
-              </div>
-              <div className="silo-item">
-                <strong>Local</strong>
-                <span>Atención directa al campo</span>
-              </div>
-            </div>
-            <p>Alfalfa, maíz, avena, concentrados y minerales con rotación diaria y carga rápida para ranchos y granjas.</p>
-          </div>
-        </div>
+  <div className="silo-card">
+    <span className="silo-label">Surtido diario</span>
+  <img src="/alimento.jpg" alt="Alimento para ganado" className="hero-img" style={{borderRadius: '16px', boxShadow: '0 4px 24px rgba(0,0,0,0.10)', marginBottom: '1rem', maxWidth: '340px', width: '100%'}} />
+    <div className="silo-stack">
+      <div className="silo-item">
+        <strong>24 h</strong>
+        <span>Respuesta por pedido</span>
+      </div>
+      <div className="silo-item">
+        <strong>+20</strong>
+        <span>Productos en stock</span>
+      </div>
+      <div className="silo-item">
+        <strong>Local</strong>
+        <span>Atención directa al campo</span>
+      </div>
+    </div>
+    <p>Alfalfa, maíz, avena, concentrados y minerales con rotación diaria y carga rápida para ranchos y granjas.</p>
+  </div>
+</div>
       </div>
     </section>
   )

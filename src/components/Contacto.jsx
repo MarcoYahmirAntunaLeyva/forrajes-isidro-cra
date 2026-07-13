@@ -50,7 +50,7 @@ export default function Contacto() {
             </li>
             <li>
               <span className="contacto-tag">Teléfono</span>
-              <a href="tel:+526181112233">618 111 22 33</a>
+              <a href="tel:+526183206091">618 320 60 91</a>
             </li>
             <li>
               <span className="contacto-tag">WhatsApp</span>

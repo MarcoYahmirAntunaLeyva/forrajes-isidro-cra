@@ -31,6 +31,7 @@ export default function Productos() {
       <div className="container">
         <p className="eyebrow">Nuestro surtido</p>
         <h2 className="productos-title">Lo que realmente se mueve en el rancho y en la granja</h2>
+<img src="/productos.jpeg" alt="Productos en stock" style={{borderRadius: '12px', margin: '1.5rem auto', display: 'block', width: '100%', maxHeight: '420px', objectFit: 'contain', background: '#f8f6f2', boxShadow: '0 2px 12px rgba(0,0,0,0.08)'}} />
         <p className="productos-sub">
           Precios de referencia por costal cerrado y por kilo, con surtido diario y asesoría
           para elegir lo correcto según el animal, la etapa y la cantidad.
