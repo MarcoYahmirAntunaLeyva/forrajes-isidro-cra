@@ -1,0 +1,82 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(239, 232, 216, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(43,32,19,0.08);
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+.site-header.is-scrolled {
+  border-color: rgba(43,32,19,0.14);
+  background: rgba(239, 232, 216, 0.98);
+  box-shadow: 0 14px 36px rgba(43,32,19,0.08);
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--olive-deep);
+}
+.brand strong { color: var(--barn); }
+
+.brand-tag {
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.main-nav { display: flex; align-items: center; gap: 30px; }
+.main-nav a { text-decoration: none; font-size: 0.92rem; font-weight: 600; color: var(--ink); transition: color 0.2s ease; }
+.main-nav a:hover { color: var(--olive-deep); }
+.nav-cta { padding: 10px 20px; font-size: 0.85rem; border-radius: 999px; }
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+.menu-toggle span { width: 24px; height: 2px; background: var(--olive-deep); }
+
+@media (max-width: 860px) {
+  .main-nav {
+    position: fixed;
+    top: 76px; right: 0; left: 0;
+    background: var(--paper);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    border-bottom: 1px solid var(--line);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.25s ease;
+  }
+  .main-nav.open { max-height: 320px; }
+  .main-nav a { width: 100%; padding: 16px 20px; border-top: 1px solid var(--line); }
+  .nav-cta { margin: 16px 20px; }
+  .menu-toggle { display: flex; }
+}

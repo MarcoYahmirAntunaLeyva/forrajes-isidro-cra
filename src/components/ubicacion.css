@@ -1,0 +1,91 @@
+.ubicacion {
+  background: linear-gradient(180deg, rgba(239,232,216,0.95), rgba(239,232,216,0.7));
+}
+
+.ubicacion-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 38px;
+  align-items: center;
+}
+
+.ubicacion-copy p {
+  max-width: 58ch;
+  color: var(--ink-soft);
+  margin-top: 18px;
+  line-height: 1.75;
+}
+
+.ubicacion-details {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.ubicacion-details div {
+  display: grid;
+  gap: 6px;
+  padding: 18px 20px;
+  border: 1px solid rgba(43,32,19,0.12);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.82);
+}
+
+.ubicacion-details strong {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--barn);
+}
+
+.ubicacion-details span {
+  font-size: 0.98rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.ubicacion-card {
+  display: grid;
+  place-items: center;
+}
+
+.ubicacion-image {
+  position: relative;
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(43, 32, 19, 0.15);
+  border: 1px solid rgba(43, 32, 19, 0.12);
+}
+
+.store-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.5));
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.location-tag {
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+@media (max-width: 900px) {
+  .ubicacion-grid { grid-template-columns: 1fr; }
+}

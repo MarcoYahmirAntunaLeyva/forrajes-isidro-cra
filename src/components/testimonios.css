@@ -1,0 +1,42 @@
+.testimonios-title {
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  margin: 16px 0 44px;
+  max-width: 26ch;
+}
+
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonio-card {
+  margin: 0;
+  background: var(--barn);
+  color: var(--paper);
+  border-radius: 8px;
+  padding: 28px 24px;
+}
+
+.testimonio-card p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin: 0 0 22px;
+}
+
+.testimonio-card footer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-top: 1px solid rgba(239,232,216,0.22);
+  padding-top: 14px;
+  font-style: normal;
+}
+.testimonio-card strong { font-family: var(--font-body); color: var(--wheat-light); }
+.testimonio-card span { font-size: 0.8rem; color: rgba(239,232,216,0.7); }
+
+@media (max-width: 900px) {
+  .testimonios-grid { grid-template-columns: 1fr; }
+}

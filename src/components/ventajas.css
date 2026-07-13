@@ -1,0 +1,41 @@
+.ventajas-title {
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  margin: 16px 0 44px;
+  max-width: 24ch;
+}
+
+.ventajas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.ventaja-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px 22px;
+  box-shadow: 0 8px 20px rgba(43, 32, 19, 0.04);
+}
+
+.ventaja-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: rgba(184,134,43,0.14);
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+}
+
+.ventaja-card h3 { font-size: 1.02rem; margin-bottom: 8px; }
+.ventaja-card p { font-size: 0.88rem; color: var(--ink-soft); margin: 0; }
+
+@media (max-width: 900px) {
+  .ventajas-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .ventajas-grid { grid-template-columns: 1fr; }
+}

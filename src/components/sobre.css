@@ -1,0 +1,49 @@
+.sobre { background: var(--paper-dim); }
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 64px;
+}
+
+.sobre-heading h2 {
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  margin-top: 16px;
+  max-width: 18ch;
+}
+
+.sobre-body p {
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  max-width: 62ch;
+}
+
+.sobre-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.highlight-card {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 18px 16px;
+}
+
+.highlight-card strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--olive-deep);
+  margin-bottom: 6px;
+}
+
+.highlight-card span {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 900px) {
+  .sobre-grid { grid-template-columns: 1fr; gap: 28px; }
+}
